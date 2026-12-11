@@ -9,11 +9,11 @@ import os
 
 RATING = "\u2605\u2605\u2605\u2605\u2606"
 COMPLAINT = (
-    "He locks the cheese drawer like a bank vault, sings off-key "
-    "to the kettle, and steals my sunny rug spot"
+    "He guards the cheese drawer like a bank vault, sings off-key "
+    "to the kettle, and naps in my sunny rug spot"
 )
 WHY_I_STAY = (
-    "but every night he leaves the last warm laundry pile for me. "
+    "but every night he saves me the last warm laundry pile. "
     "Renewing my lease."
 )
 REVIEW = f"{RATING} {COMPLAINT} \u2014 {WHY_I_STAY}"
